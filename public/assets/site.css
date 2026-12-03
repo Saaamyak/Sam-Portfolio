@@ -242,6 +242,18 @@ section:not(.hero) { padding: var(--section) var(--gutter) 0; }
 .project__pair img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 0 0; background: var(--raised); border-radius: var(--radius); box-shadow: 0 0 0 1px var(--hairline); }
 .project__pair figcaption { margin-top: 14px; color: var(--ink-3); font-size: 0.9375rem; }
 .project__meta { margin-top: 32px; color: var(--ink-3); max-width: 70ch; }
+.note--wide { grid-column: 1 / -1; }
+.note--wide p { max-width: 72ch; }
+.apps { max-width: var(--measure); margin: clamp(72px, 10vw, 120px) auto 0; padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid var(--hairline); }
+.apps__title { font-size: clamp(1.75rem, 3.6vw, 2.75rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 700; }
+.apps__title span { display: block; margin-top: 8px; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); line-height: 1.45; letter-spacing: -0.01em; font-weight: 400; color: var(--ink-2); }
+.apps__grid { margin-top: clamp(32px, 4vw, 48px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.app { background: var(--raised); border-radius: var(--radius); padding: clamp(24px, 3vw, 36px); display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(20px, 2.5vw, 32px); align-items: start; }
+.app img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 0 0 1px var(--hairline), 0 20px 50px -24px rgba(0, 0, 0, 0.9); }
+.app__body { display: flex; flex-direction: column; gap: 12px; height: 100%; color: var(--ink-2); }
+.app__name { color: var(--ink); font-size: clamp(1.375rem, 2.2vw, 1.75rem); line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; }
+.app__meta { color: var(--ink-3); font-size: 0.9375rem; }
+.app .link { margin-top: auto; }
 
 /* ---------- Writing ---------- */
 .shelves { max-width: var(--measure); margin: clamp(48px, 7vw, 80px) auto 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px clamp(24px, 4vw, 56px); }
@@ -292,12 +304,15 @@ section.contact { position: relative; padding-bottom: clamp(200px, 26vw, 360px);
   .project__links { grid-column: auto; }
   .specs { grid-template-columns: 1fr; }
   .project__pair { grid-template-columns: 1fr; }
+  .apps__grid { grid-template-columns: 1fr; }
   .note--lead { grid-row: auto; min-height: 420px; background-position: 0 0, 50% 8%, 0 0, 0 0; background-size: auto, 300% auto, auto, auto; }
   .shelves { grid-template-columns: 1fr; gap: 40px; }
   .cred-list { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
+  .app { grid-template-columns: 1fr; }
+  .app img { max-width: 220px; }
   .hero__ridges { height: 58%; }
   .hero__copy { padding-top: calc(52px + 56px); }
 }
