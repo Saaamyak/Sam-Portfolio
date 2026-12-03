@@ -16,8 +16,8 @@
   <meta property="og:image" content="https://samyakportfolio.netlify.app/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css?v=cf0b86f1">
-  <script src="/assets/site.js?v=cf0b86f1" defer></script>
+  <link rel="stylesheet" href="/assets/site.css?v=32e8cd1d">
+  <script src="/assets/site.js?v=32e8cd1d" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -218,7 +218,7 @@
     <!-- Field notes -->
     <section class="notes" id="notes" aria-labelledby="notes-title">
       <h2 class="section-title" id="notes-title">Field notes.</h2>
-      <p class="section-lede">Three problems worth telling. Client details stay with the client.</p>
+      <p class="section-lede">Four problems worth telling. Client details stay with the client.</p>
       <div class="bento">
         <article class="note note--lead">
           <h3 class="note__title">Taking apart an XDR bypass.</h3>
@@ -234,6 +234,11 @@
           <h3 class="note__title">A SOC process from zero.</h3>
           <p>Who triages, who owns what, when TAC gets the call, and what the advisory email says. Designed, documented and refined against real incidents.</p>
           <p class="note__tags">NIST 800-61 · RACI · SOP</p>
+        </article>
+        <article class="note note--wide">
+          <h3 class="note__title">Pulling Babuk off a laptop.</h3>
+          <p>A Babuk ransomware variant landed on an employee laptop, mounted itself as a virtual disk and started beaconing to a command-and-control server overseas. We cut the laptop off the network first. A reputation check showed which engines detected the file. The malware stopped antivirus services from even starting, so we broke its hold with Microsoft’s Malicious Software Removal Tool, then swept the disk with the engines that caught it and a full EDR scan until it came back clean.</p>
+          <p class="note__tags">Ransomware · C2 beaconing · Containment · Multi-engine sweep · EDR</p>
         </article>
       </div>
     </section>
@@ -276,6 +281,30 @@
 
         <p class="project__meta">Covers policies and NAT, address and service objects, Virtual IPs, admin hardening, LDAP, IPsec and SSL-VPN, SD-WAN, OSPF and BGP. Works on desktop, tablet and phone. Built with React, TypeScript and Vite, tested with Playwright.</p>
       </article>
+
+      <div class="apps" aria-labelledby="apps-title">
+        <h3 class="apps__title" id="apps-title">Two private iPhone apps.<span>No account, no server, no network. Your data never leaves the phone.</span></h3>
+        <div class="apps__grid">
+          <article class="app">
+            <img src="/assets/projects/pinglet/today.jpg" alt="Pinglet: a dark-mode Today list with tasks grouped by Overdue, Today and Upcoming" width="414" height="900" loading="lazy" decoding="async">
+            <div class="app__body">
+              <h4 class="app__name">Pinglet.</h4>
+              <p>A calm to-do and reminders app. Tasks group themselves by when they are due, a local notification pings at the right time, and an interactive home-screen widget lets you tick tasks off without opening the app.</p>
+              <p class="app__meta">SwiftUI · SwiftData · WidgetKit · App Intents · iOS 26</p>
+              <a class="link" href="https://github.com/Saaamyak/Pinglet" rel="noopener" target="_blank">Source on GitHub<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="app">
+            <img src="/assets/projects/clothledger/home.jpg" alt="ClothLedger: a dark academia ledger showing pieces in wash, unpaid rupees and a list of laundry batches" width="552" height="1200" loading="lazy" decoding="async">
+            <div class="app__body">
+              <h4 class="app__name">ClothLedger.</h4>
+              <p>A laundry ledger. Log a bag at the door in a few taps, mark it all returned in one, and a short return flags exactly what is missing. Tracks every rupee paid or unpaid, with per-batch reminders.</p>
+              <p class="app__meta">SwiftUI · SwiftData · zero dependencies · iOS 17</p>
+              <a class="link" href="https://github.com/Saaamyak/ClothLedger" rel="noopener" target="_blank">Source on GitHub<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- Writing -->

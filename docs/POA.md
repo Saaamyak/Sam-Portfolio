@@ -92,6 +92,10 @@ Replace the 2025 portfolio with a site that presents Samyak Goel as a **Senior S
 - [x] Stale-CSS bug from Samyak's recording: assets revalidate every visit; CSS/JS versioned with `?v=`
 - [x] Merged (PR #3, 2026-11-11); live
 
+## iPhone apps + Babuk field note ✅ (2026-12-03)
+- Projects: `.apps` block with Pinglet and ClothLedger cards (`assets/projects/{pinglet,clothledger}/`).
+- Field notes: `.note--wide` fourth note, Babuk ransomware containment and cleanup.
+
 ## Next: improvement backlog (agreed 2026-11-11)
 
 - [ ] Writing section: show latest Medium posts (RSS)
