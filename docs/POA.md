@@ -99,6 +99,7 @@ Replace the 2025 portfolio with a site that presents Samyak Goel as a **Senior S
 ## Resume ATS + Antisyphon certs ✅ (2026-12-05)
 - Resume tuned for ATS (PR #8): visible contact links, security keywords added.
 - Credentials: "SOC Core Skills" replaced by Active Defense & Cyber Deception and SOC Detection Engineering (Antisyphon), certificate PDFs in `files/certs/`.
+- PCDRA now links to a hosted PDF, ISC2 CC to Credly (no more LinkedIn/Drive links).
 
 ## Next: improvement backlog (agreed 2026-11-11)
 
