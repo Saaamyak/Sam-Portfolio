@@ -100,6 +100,7 @@ Replace the 2025 portfolio with a site that presents Samyak Goel as a **Senior S
 - Resume tuned for ATS (PR #8): visible contact links, security keywords added.
 - Credentials: "SOC Core Skills" replaced by Active Defense & Cyber Deception and SOC Detection Engineering (Antisyphon), certificate PDFs in `files/certs/`.
 - PCDRA now links to a hosted PDF, ISC2 CC and MITRE ATT&CK v13 to Credly (no more LinkedIn/Drive links).
+- CV folder: single CV, same name and file as the site download.
 
 ## Next: improvement backlog (agreed 2026-11-11)
 
