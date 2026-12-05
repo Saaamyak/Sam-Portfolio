@@ -96,6 +96,10 @@ Replace the 2025 portfolio with a site that presents Samyak Goel as a **Senior S
 - Projects: `.apps` block with Pinglet and ClothLedger cards (`assets/projects/{pinglet,clothledger}/`).
 - Field notes: `.note--wide` fourth note, Babuk ransomware containment and cleanup.
 
+## Resume ATS + Antisyphon certs ✅ (2026-12-05)
+- Resume tuned for ATS (PR #8): visible contact links, security keywords added.
+- Credentials: "SOC Core Skills" replaced by Active Defense & Cyber Deception and SOC Detection Engineering (Antisyphon), certificate PDFs in `files/certs/`.
+
 ## Next: improvement backlog (agreed 2026-11-11)
 
 - [ ] Writing section: show latest Medium posts (RSS)
