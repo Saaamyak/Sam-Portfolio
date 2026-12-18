@@ -102,6 +102,9 @@ Replace the 2025 portfolio with a site that presents Samyak Goel as a **Senior S
 - PCDRA now links to a hosted PDF, ISC2 CC and MITRE ATT&CK v13 to Credly (no more LinkedIn/Drive links).
 - CV folder: single CV, same name and file as the site download.
 
+## Professional CV rewrite ✅ (2026-12-18)
+- New single CV (plain tone, 2 pages, ATS-clean) replaces the site resume. See SESSION_CONTEXT decision log.
+
 ## Next: improvement backlog (agreed 2026-11-11)
 
 - [ ] Writing section: show latest Medium posts (RSS)
